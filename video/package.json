@@ -1,0 +1,18 @@
+{
+    "name": "mumbai-lyrics-video",
+    "version": "1.0.0",
+    "description": "Remotion video with synchronized lyrics",
+    "scripts": {
+        "start": "remotion preview src/index.tsx",
+        "build": "remotion render src/index.tsx Main ../output/video.mp4"
+    },
+    "dependencies": {
+        "remotion": "latest",
+        "@remotion/cli": "latest",
+        "react": "latest",
+        "react-dom": "latest",
+        "@types/react": "latest",
+        "@types/react-dom": "latest",
+        "typescript": "latest"
+    }
+}

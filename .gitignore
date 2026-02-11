@@ -1,0 +1,9 @@
+node_modules/
+output/
+input/*.mp3
+input/*.mp4
+video/node_modules/
+video/build/
+.env
+.DS_Store
+*.log
